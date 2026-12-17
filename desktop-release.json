@@ -1,0 +1,12 @@
+{
+  "name": "l10n-glossary",
+  "version": "0.2.11",
+  "module": "l10n_glossary",
+  "python_path": "src",
+  "entry": "l10n_glossary.main:main",
+  "icon": "l10n-glossary",
+  "description": "Glossary editor for localization \u2014 manage term lists, flag inconsistencies",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
