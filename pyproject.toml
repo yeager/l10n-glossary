@@ -36,3 +36,7 @@ Issues = "https://github.com/yeager/l10n-glossary/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/l10n-glossary.svg", "data/icons/se.danielnylander.l10n-glossary.svg"]
+"share/applications" = ["data/se.danielnylander.l10n-glossary.desktop"]
